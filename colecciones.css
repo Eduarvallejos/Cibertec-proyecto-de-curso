@@ -1,0 +1,33 @@
+.info {
+  width: 100%;
+  text-align: center;
+  flex: 1;
+  padding: 20px;
+}
+.info h2 {
+  font-size: 2.5rem;
+  color: #020f59;
+  margin-bottom: 15px;
+}
+.info p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  color: #444;
+  margin: 0 auto;
+}
+
+.especificaciones {
+  display: flex;
+  flex-direction: column;
+  margin: 50px auto;
+}
+
+.especificaciones h3 {
+  font-size: 2rem;
+  color: #252ED9;
+  margin-left: 25%;
+}
+
+.marcas {
+  margin-bottom: 50px;
+}

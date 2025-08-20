@@ -1,0 +1,285 @@
+/* Estilos generales */
+:root {
+  --azul-principal: #1d3557;
+  --amarillo-suave: #fcd34d;
+  --gris-claro: #f4f4f4;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  padding-top: 100px; /* Espacio para la barra fija */
+  background-color: var(--gris-claro);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+main {
+  flex: 1;
+}
+
+.logo {
+  margin: 5px;
+}
+
+/* Barra de navegación */
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--azul-principal);
+  padding: 10px 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 100px;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.navegacion {
+  display: flex;
+  position: relative;
+  left: 200px;
+  gap: 20px;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 6px 20px;
+  border-radius: 15px;
+}
+
+.navegacion a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: background 0.3s;
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+
+.navegacion a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--amarillo-suave);
+}
+
+nav a.active {
+  background-color: var(--amarillo-suave);
+  color: var(--azul-principal);
+}
+
+.icono {
+  position: relative;
+  display: inline-block;
+  left: 200px;
+  font-size: 2rem;
+  color: white;
+  margin-left: 10px;
+}
+
+.buscador {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  padding: 5px;
+}
+
+.buscador input {
+  border: none;
+  outline: none;
+  padding: 5px;
+  font-size: 1rem;
+  width: 250px;
+}
+
+/* Títulos de sección */
+h1,
+H2 {
+  text-align: center;
+  color: #333;
+}
+
+h1 {
+  font-size: 4rem;
+  margin: 40px 0 20px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin: 40px 0 15px;
+}
+
+/* Contenedores de imágenes */
+.container.titulo {
+  background-image: url("./images/slider-2.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sobre-nosotros {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 20px;
+  text-align: center;
+  margin: 20px auto;
+}
+
+.sobre-nosotros .info,
+.sobre-nosotros .video {
+  max-width: 800px;
+  width: 90%;
+  margin-bottom: 20px;
+}
+
+.sobre-nosotros video {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f4f4;
+  border-radius: 15px;
+}
+.preventa {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.preventa-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+}
+
+.preventa-info p {
+  width: 50%;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+.cards .card {
+  background-color: white;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.cards .card:hover {
+  transform: translateY(-5px);
+}
+
+.cards .imagen {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+}
+.card-info {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-info p {
+  font-weight: bold;
+  color: #333;
+}
+
+.card-info .next {
+  color: #333;
+  font-size: 2.5rem;
+  transition: color 0.3s;
+}
+
+.card-info .next:hover {
+  color: var(--amarillo-suave);
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 30px;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  animation: pulse 2s infinite;
+}
+
+.whatsapp-float i {
+  line-height: 60px;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+footer {
+  background-color: var(--azul-principal);
+  color: #ccc;
+  padding: 40px 20px;
+  text-align: center;
+  height: 250px;
+  box-sizing: border-box;
+}
+.footer-links {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.footer-card h3 {
+  margin-bottom: 10px;
+  color: white;
+}
+
+.footer-card a {
+  color: #999;
+  text-decoration: none;
+  display: block;
+  margin: 5px 0;
+  transition: color 0.3s;
+}
+.footer-card a:hover {
+  color: var(--amarillo-suave);
+}
+
